@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <rect width="480" height="480" fill="#F7F6F2"/>
+  <circle cx="240" cy="240" r="96" stroke="#D2D0C8" stroke-width="6" fill="#FFFFFF"/>
+  <path d="M240 176V240L282 264" stroke="#A5A5A5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="240" cy="240" r="6" fill="#A5A5A5"/>
+  <text x="240" y="388" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#777777">Imagen no disponible</text>
+</svg>

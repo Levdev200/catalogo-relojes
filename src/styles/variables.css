@@ -1,0 +1,37 @@
+:root {
+  --bg-page: #F7F6F2;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F2F0EA;
+  --text-primary: #292929;
+  --text-secondary: #5C5C5C;
+  --border-color: #E8E7E3;
+  --border-strong: #D2D0C8;
+  --accent-muted: #A5A5A5;
+
+  --badge-available-bg: #EDF5EF;
+  --badge-available-text: #1E4D2B;
+  --badge-available-border: #C5DBC9;
+
+  --badge-order-bg: #F3F2ED;
+  --badge-order-text: #4C4A43;
+  --badge-order-border: #D9D6CC;
+
+  --danger-bg: #FDF2F2;
+  --danger-text: #8C2323;
+  --danger-border: #EACACA;
+
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --container-max: 1200px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+}

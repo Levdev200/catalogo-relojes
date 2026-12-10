@@ -1,0 +1,11 @@
+/index.html
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/data/catalog.json
+  Cache-Control: no-cache, max-age=0, must-revalidate
+
+/images/watches/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

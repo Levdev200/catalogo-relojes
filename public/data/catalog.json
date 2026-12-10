@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09T22:54:19.557Z",
+  "products": [
+    {
+      "id": "c524a7c7-255d-4530-8665-cd43d0d4a54a",
+      "slug": "invicta-specialty-35680",
+      "brand": "INVICTA",
+      "model": "Specialty",
+      "reference": "35680",
+      "price": 250000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Silicona",
+        "color": "Negro Dorado",
+        "caseDiameterMm": 45,
+        "waterResistance": "100 metros"
+      },
+      "images": [
+        {
+          "id": "2e966c29-677f-4764-974c-363f1eaffcd6",
+          "alt": "Fotografía de INVICTA specialty",
+          "sizes": {
+            "card": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/2e966c29-677f-4764-974c-363f1eaffcd6-480.webp",
+            "medium": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/2e966c29-677f-4764-974c-363f1eaffcd6-960.webp",
+            "large": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/2e966c29-677f-4764-974c-363f1eaffcd6-1440.webp"
+          }
+        },
+        {
+          "id": "130e1ee5-ef95-4df9-a2e3-dda16e6f1937",
+          "alt": "Fotografía de INVICTA specialty",
+          "sizes": {
+            "card": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/130e1ee5-ef95-4df9-a2e3-dda16e6f1937-480.webp",
+            "medium": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/130e1ee5-ef95-4df9-a2e3-dda16e6f1937-960.webp",
+            "large": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/130e1ee5-ef95-4df9-a2e3-dda16e6f1937-1440.webp"
+          }
+        },
+        {
+          "id": "4e555799-26bf-4557-b24d-393cc09e622f",
+          "alt": "Fotografía de INVICTA specialty",
+          "sizes": {
+            "card": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/4e555799-26bf-4557-b24d-393cc09e622f-480.webp",
+            "medium": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/4e555799-26bf-4557-b24d-393cc09e622f-960.webp",
+            "large": "/images/watches/c524a7c7-255d-4530-8665-cd43d0d4a54a/4e555799-26bf-4557-b24d-393cc09e622f-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-04T05:09:42.178Z",
+      "updatedAt": "2026-12-09T22:27:59.657Z"
+    },
+    {
+      "id": "8aa34a82-4e9d-4d26-9656-70732ce9e587",
+      "slug": "invicta-specialty-12845",
+      "brand": "INVICTA",
+      "model": "Specialty",
+      "reference": "12845",
+      "price": 250000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Silicona",
+        "color": "Negro Rojo",
+        "caseDiameterMm": 45,
+        "waterResistance": "100 metros"
+      },
+      "images": [
+        {
+          "id": "b538fbc7-864f-4a8a-9041-8211db8518f6",
+          "alt": "Fotografía de INVICTA Specialty",
+          "sizes": {
+            "card": "/images/watches/8aa34a82-4e9d-4d26-9656-70732ce9e587/b538fbc7-864f-4a8a-9041-8211db8518f6-480.webp",
+            "medium": "/images/watches/8aa34a82-4e9d-4d26-9656-70732ce9e587/b538fbc7-864f-4a8a-9041-8211db8518f6-960.webp",
+            "large": "/images/watches/8aa34a82-4e9d-4d26-9656-70732ce9e587/b538fbc7-864f-4a8a-9041-8211db8518f6-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-09T22:27:25.710Z",
+      "updatedAt": "2026-12-09T22:27:25.710Z"
+    },
+    {
+      "id": "c9382f04-a293-4f7c-bdfd-e98b555cfedf",
+      "slug": "invicta-12847-specialty",
+      "brand": "INVICTA",
+      "model": "12847",
+      "reference": "Specialty",
+      "price": 250000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Silicona",
+        "color": "Azul Dorado",
+        "caseDiameterMm": 45,
+        "waterResistance": "100 metros"
+      },
+      "images": [
+        {
+          "id": "48080fbd-04bb-48aa-a446-bedebe16ee5b",
+          "alt": "Fotografía de INVICTA 12847",
+          "sizes": {
+            "card": "/images/watches/c9382f04-a293-4f7c-bdfd-e98b555cfedf/48080fbd-04bb-48aa-a446-bedebe16ee5b-480.webp",
+            "medium": "/images/watches/c9382f04-a293-4f7c-bdfd-e98b555cfedf/48080fbd-04bb-48aa-a446-bedebe16ee5b-960.webp",
+            "large": "/images/watches/c9382f04-a293-4f7c-bdfd-e98b555cfedf/48080fbd-04bb-48aa-a446-bedebe16ee5b-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-09T22:32:13.370Z",
+      "updatedAt": "2026-12-09T22:32:13.370Z"
+    },
+    {
+      "id": "26f242b0-41ed-4a1d-ab53-c2f713980b7b",
+      "slug": "invicta-pro-diver-47176",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "47176",
+      "price": 300000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Malla milanesa",
+        "color": "Plateado / Bisel Pepsi",
+        "caseDiameterMm": 43,
+        "waterResistance": "100 metros"
+      },
+      "images": [
+        {
+          "id": "bde97894-a22b-4eb4-8cd9-d6efc84ae522",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/26f242b0-41ed-4a1d-ab53-c2f713980b7b/bde97894-a22b-4eb4-8cd9-d6efc84ae522-480.webp",
+            "medium": "/images/watches/26f242b0-41ed-4a1d-ab53-c2f713980b7b/bde97894-a22b-4eb4-8cd9-d6efc84ae522-960.webp",
+            "large": "/images/watches/26f242b0-41ed-4a1d-ab53-c2f713980b7b/bde97894-a22b-4eb4-8cd9-d6efc84ae522-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-09T22:47:07.150Z",
+      "updatedAt": "2026-12-09T22:48:55.531Z"
+    },
+    {
+      "id": "28a6caa0-668f-418d-a13a-210bfe23ef57",
+      "slug": "invicta-coalition-forces-48350",
+      "brand": "INVICTA",
+      "model": "Coalition Forces",
+      "reference": "48350",
+      "price": 400000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Plateado Dorado",
+        "caseDiameterMm": 45,
+        "waterResistance": "50 metros"
+      },
+      "images": [
+        {
+          "id": "f8a06a2f-7d2b-4625-a4c6-b5d131d8e162",
+          "alt": "Fotografía de INVICTA Coalition Forces",
+          "sizes": {
+            "card": "/images/watches/28a6caa0-668f-418d-a13a-210bfe23ef57/f8a06a2f-7d2b-4625-a4c6-b5d131d8e162-480.webp",
+            "medium": "/images/watches/28a6caa0-668f-418d-a13a-210bfe23ef57/f8a06a2f-7d2b-4625-a4c6-b5d131d8e162-960.webp",
+            "large": "/images/watches/28a6caa0-668f-418d-a13a-210bfe23ef57/f8a06a2f-7d2b-4625-a4c6-b5d131d8e162-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-09T22:54:19.557Z",
+      "updatedAt": "2026-12-09T22:54:19.557Z"
+    }
+  ]
+}
