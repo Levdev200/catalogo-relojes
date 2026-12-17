@@ -52,6 +52,10 @@ export const sampleCatalog = {
       reference: 'BR-200',
       price: 780000,
       availability: 'out_of_stock',
+      specifications: {
+        movement: 'Automático',
+        caseDiameterMm: 46
+      },
       images: [
         {
           id: 'cccccccc-cccc-4ccc-8ccc-cccccccccccc',
@@ -73,6 +77,10 @@ export const sampleCatalog = {
       model: 'Minimal Blanco',
       price: 320000,
       availability: 'available',
+      specifications: {
+        movement: 'Cuarzo',
+        caseDiameterMm: 38
+      },
       images: [
         {
           id: 'dddddddd-dddd-4ddd-8ddd-dddddddddddd',

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T22:54:19.557Z",
+  "updatedAt": "2026-12-17T07:45:37.613Z",
   "products": [
     {
       "id": "c524a7c7-255d-4530-8665-cd43d0d4a54a",
@@ -84,10 +84,10 @@
     },
     {
       "id": "c9382f04-a293-4f7c-bdfd-e98b555cfedf",
-      "slug": "invicta-12847-specialty",
+      "slug": "invicta-specialty-12847",
       "brand": "INVICTA",
-      "model": "12847",
-      "reference": "Specialty",
+      "model": "Specialty",
+      "reference": "12847",
       "price": 250000,
       "availability": "available",
       "specifications": {
@@ -111,7 +111,7 @@
         }
       ],
       "createdAt": "2026-12-09T22:32:13.370Z",
-      "updatedAt": "2026-12-09T22:32:13.370Z"
+      "updatedAt": "2026-12-10T01:38:42.729Z"
     },
     {
       "id": "26f242b0-41ed-4a1d-ab53-c2f713980b7b",
@@ -174,6 +174,189 @@
       ],
       "createdAt": "2026-12-09T22:54:19.557Z",
       "updatedAt": "2026-12-09T22:54:19.557Z"
+    },
+    {
+      "id": "2a0c7ec6-03ed-4a42-a014-cc8e5b0cb59d",
+      "slug": "invicta-pro-diver-46902",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "46902",
+      "price": 280000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Dorado",
+        "caseDiameterMm": 46,
+        "waterResistance": "50 metros"
+      },
+      "images": [
+        {
+          "id": "b3612db8-918c-487d-ae91-f191cb78be94",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/2a0c7ec6-03ed-4a42-a014-cc8e5b0cb59d/b3612db8-918c-487d-ae91-f191cb78be94-480.webp",
+            "medium": "/images/watches/2a0c7ec6-03ed-4a42-a014-cc8e5b0cb59d/b3612db8-918c-487d-ae91-f191cb78be94-960.webp",
+            "large": "/images/watches/2a0c7ec6-03ed-4a42-a014-cc8e5b0cb59d/b3612db8-918c-487d-ae91-f191cb78be94-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-10T01:20:31.777Z",
+      "updatedAt": "2026-12-10T01:20:31.777Z"
+    },
+    {
+      "id": "33a2cd1b-7a7f-4aa3-864a-e72cbf87b5dd",
+      "slug": "invicta-speedway-17026",
+      "brand": "INVICTA",
+      "model": "Speedway",
+      "reference": "17026",
+      "price": 500000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Plateado Dorado",
+        "waterResistance": "200 metros"
+      },
+      "images": [
+        {
+          "id": "6bebd251-e873-4896-9427-62182a631d5a",
+          "alt": "Fotografía de INVICTA Speedway",
+          "sizes": {
+            "card": "/images/watches/33a2cd1b-7a7f-4aa3-864a-e72cbf87b5dd/6bebd251-e873-4896-9427-62182a631d5a-480.webp",
+            "medium": "/images/watches/33a2cd1b-7a7f-4aa3-864a-e72cbf87b5dd/6bebd251-e873-4896-9427-62182a631d5a-960.webp",
+            "large": "/images/watches/33a2cd1b-7a7f-4aa3-864a-e72cbf87b5dd/6bebd251-e873-4896-9427-62182a631d5a-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-10T01:22:20.388Z",
+      "updatedAt": "2026-12-10T01:22:20.388Z"
+    },
+    {
+      "id": "1ef77bb1-2627-4cde-a63e-d64e9dc8b34b",
+      "slug": "invicta-pro-diver-8928ob",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "8928OB",
+      "price": 500000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Automático",
+        "gender": "Hombre",
+        "color": "Azul Plata Dorado",
+        "caseDiameterMm": 40,
+        "waterResistance": "200 metros"
+      },
+      "images": [
+        {
+          "id": "cc74fee8-c78c-40c1-92a6-ec94ece489e3",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/1ef77bb1-2627-4cde-a63e-d64e9dc8b34b/cc74fee8-c78c-40c1-92a6-ec94ece489e3-480.webp",
+            "medium": "/images/watches/1ef77bb1-2627-4cde-a63e-d64e9dc8b34b/cc74fee8-c78c-40c1-92a6-ec94ece489e3-960.webp",
+            "large": "/images/watches/1ef77bb1-2627-4cde-a63e-d64e9dc8b34b/cc74fee8-c78c-40c1-92a6-ec94ece489e3-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-10T01:25:44.853Z",
+      "updatedAt": "2026-12-10T01:25:44.853Z"
+    },
+    {
+      "id": "17e1de11-93f8-4360-899b-32178c0ea8c9",
+      "slug": "invicta-pro-diver-8934",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "8934",
+      "price": 350000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Negro dorado",
+        "caseDiameterMm": 37.5,
+        "waterResistance": "200 metros"
+      },
+      "images": [
+        {
+          "id": "1ae62362-3f78-4352-be98-ab3f009a6536",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/17e1de11-93f8-4360-899b-32178c0ea8c9/1ae62362-3f78-4352-be98-ab3f009a6536-480.webp",
+            "medium": "/images/watches/17e1de11-93f8-4360-899b-32178c0ea8c9/1ae62362-3f78-4352-be98-ab3f009a6536-960.webp",
+            "large": "/images/watches/17e1de11-93f8-4360-899b-32178c0ea8c9/1ae62362-3f78-4352-be98-ab3f009a6536-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-10T01:28:12.369Z",
+      "updatedAt": "2026-12-10T01:28:12.369Z"
+    },
+    {
+      "id": "41cc05cf-1886-40f3-b7d1-c92bf6e4fd4c",
+      "slug": "invicta-pro-diver-8932ob",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "8932OB",
+      "price": 400000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Plateado",
+        "caseDiameterMm": 37.5,
+        "waterResistance": "200 metros"
+      },
+      "images": [
+        {
+          "id": "e27f1bfc-ebc4-469a-8142-0417791b807d",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/41cc05cf-1886-40f3-b7d1-c92bf6e4fd4c/e27f1bfc-ebc4-469a-8142-0417791b807d-480.webp",
+            "medium": "/images/watches/41cc05cf-1886-40f3-b7d1-c92bf6e4fd4c/e27f1bfc-ebc4-469a-8142-0417791b807d-960.webp",
+            "large": "/images/watches/41cc05cf-1886-40f3-b7d1-c92bf6e4fd4c/e27f1bfc-ebc4-469a-8142-0417791b807d-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-10T01:30:46.186Z",
+      "updatedAt": "2026-12-17T07:45:37.613Z"
+    },
+    {
+      "id": "19cd3522-fd65-4d9e-bcab-74a182af1e88",
+      "slug": "invicta-pro-diver-46903",
+      "brand": "INVICTA",
+      "model": "Pro Diver",
+      "reference": "46903",
+      "price": 300000,
+      "availability": "available",
+      "specifications": {
+        "movement": "Cuarzo",
+        "gender": "Hombre",
+        "caseMaterial": "Acero inoxidable",
+        "strapMaterial": "Acero inoxidable",
+        "color": "Negro",
+        "caseDiameterMm": 46,
+        "waterResistance": "50"
+      },
+      "images": [
+        {
+          "id": "5c6ad95c-a5b2-4568-a27f-cc87ba97f1b7",
+          "alt": "Fotografía de INVICTA Pro Diver",
+          "sizes": {
+            "card": "/images/watches/19cd3522-fd65-4d9e-bcab-74a182af1e88/5c6ad95c-a5b2-4568-a27f-cc87ba97f1b7-480.webp",
+            "medium": "/images/watches/19cd3522-fd65-4d9e-bcab-74a182af1e88/5c6ad95c-a5b2-4568-a27f-cc87ba97f1b7-960.webp",
+            "large": "/images/watches/19cd3522-fd65-4d9e-bcab-74a182af1e88/5c6ad95c-a5b2-4568-a27f-cc87ba97f1b7-1440.webp"
+          }
+        }
+      ],
+      "createdAt": "2026-12-12T13:19:17.217Z",
+      "updatedAt": "2026-12-12T13:19:17.217Z"
     }
   ]
 }

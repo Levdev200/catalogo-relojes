@@ -6,7 +6,8 @@ export function FilterPanel({
   isOpen,
   onClose,
   filters,
-  brands,
+  movements,
+  sizes,
   onChangeFilter,
   onClearFilters,
   hasActive
@@ -50,19 +51,38 @@ export function FilterPanel({
 
         <div className="filter-panel__fields">
           <div className="filter-field">
-            <label htmlFor="filter-brand" className="filter-field__label">
-              Marca
+            <label htmlFor="filter-movement" className="filter-field__label">
+              Movimiento
             </label>
             <select
-              id="filter-brand"
+              id="filter-movement"
               className="filter-field__control"
-              value={filters.brand}
-              onChange={(event) => onChangeFilter('brand', event.target.value)}
+              value={filters.movement}
+              onChange={(event) => onChangeFilter('movement', event.target.value)}
             >
-              <option value="">Todas las marcas</option>
-              {brands.map((brand) => (
-                <option key={brand} value={brand}>
-                  {brand}
+              <option value="">Todos</option>
+              {movements.map((movement) => (
+                <option key={movement} value={movement}>
+                  {movement}
+                </option>
+              ))}
+            </select>
+          </div>
+
+          <div className="filter-field">
+            <label htmlFor="filter-size" className="filter-field__label">
+              Tamaño de caja
+            </label>
+            <select
+              id="filter-size"
+              className="filter-field__control"
+              value={filters.size}
+              onChange={(event) => onChangeFilter('size', event.target.value)}
+            >
+              <option value="">Todos</option>
+              {sizes.map((size) => (
+                <option key={size} value={String(size)}>
+                  {size} mm
                 </option>
               ))}
             </select>

@@ -6,7 +6,8 @@ import {
 } from '../../src/config/site.js';
 import { formatPrice } from '../../src/utils/formatPrice.js';
 import {
-  extractBrands,
+  extractMovements,
+  extractSizes,
   filterProducts,
   normalizeText,
   validatePriceRange
@@ -54,13 +55,18 @@ describe('normalizeText y búsqueda/filtros', () => {
     expect(res[0].model).toBe('Crono Ónix');
   });
 
-  it('filtra por marca', () => {
-    const res = filterProducts(products, { brand: 'Aurora Ejemplo', availability: 'all' });
-    expect(res).toHaveLength(2);
+  it('filtra por movimiento y extrae movimientos únicos ordenados', () => {
+    expect(extractMovements(products)).toEqual(['Automático', 'Cuarzo']);
+    const res = filterProducts(products, { movement: 'automatico', availability: 'all' });
+    expect(res).toHaveLength(1);
+    expect(res[0].id).toBe('22222222-2222-4222-8222-222222222222');
   });
 
-  it('extrae marcas ordenadas y sin duplicados', () => {
-    expect(extractBrands(products)).toEqual(['Aurora Ejemplo', 'Boreal Ejemplo']);
+  it('filtra por tamaño de caja y extrae tamaños ordenados', () => {
+    expect(extractSizes(products)).toEqual([38, 40, 46]);
+    const res = filterProducts(products, { size: '40', availability: 'all' });
+    expect(res).toHaveLength(1);
+    expect(res[0].id).toBe('11111111-1111-4111-8111-111111111111');
   });
 
   it('filtra por rango de precios mínimo y máximo', () => {
@@ -87,17 +93,17 @@ describe('normalizeText y búsqueda/filtros', () => {
     expect(out).toHaveLength(1);
   });
 
-  it('combina búsqueda, marca, precio y disponibilidad manteniendo el orden', () => {
+  it('combina búsqueda, movimiento, tamaño, precio y disponibilidad manteniendo el orden', () => {
     const res = filterProducts(products, {
       query: 'aurora',
-      brand: 'Aurora Ejemplo',
+      movement: 'Cuarzo',
+      size: '38',
       minPrice: '300000',
       maxPrice: '500000',
       availability: 'available'
     });
     expect(res.map((p) => p.id)).toEqual([
-      '33333333-3333-4333-8333-333333333333',
-      '11111111-1111-4111-8111-111111111111'
+      '33333333-3333-4333-8333-333333333333'
     ]);
   });
 });

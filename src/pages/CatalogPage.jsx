@@ -6,7 +6,8 @@ import { useProducts } from '../hooks/useProducts.js';
 import {
   DEFAULT_FILTERS,
   buildSearchParamsFromFilters,
-  extractBrands,
+  extractMovements,
+  extractSizes,
   filterProducts,
   hasActiveFilters,
   parseFiltersFromSearchParams
@@ -17,7 +18,8 @@ import { ProductGrid } from '../components/ProductGrid.jsx';
 
 function countActiveSecondaryFilters(filters) {
   let count = 0;
-  if (filters.brand) count += 1;
+  if (filters.movement) count += 1;
+  if (filters.size !== '') count += 1;
   if (filters.minPrice !== '') count += 1;
   if (filters.maxPrice !== '') count += 1;
   if (filters.availability && filters.availability !== 'all') count += 1;
@@ -34,7 +36,8 @@ export function CatalogPage() {
   }, []);
 
   const filters = useMemo(() => parseFiltersFromSearchParams(searchParams), [searchParams]);
-  const brands = useMemo(() => extractBrands(products), [products]);
+  const movements = useMemo(() => extractMovements(products), [products]);
+  const sizes = useMemo(() => extractSizes(products), [products]);
   const filteredProducts = useMemo(() => filterProducts(products, filters), [products, filters]);
 
   const active = hasActiveFilters(filters);
@@ -84,7 +87,8 @@ export function CatalogPage() {
           isOpen={filtersOpen}
           onClose={() => setFiltersOpen(false)}
           filters={filters}
-          brands={brands}
+          movements={movements}
+          sizes={sizes}
           onChangeFilter={(key, value) => updateFilters({ [key]: value })}
           onClearFilters={handleClearFilters}
           hasActive={active}

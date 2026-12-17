@@ -5,6 +5,20 @@ import { AvailabilityBadge } from './AvailabilityBadge.jsx';
 
 const PLACEHOLDER_SRC = '/images/placeholder-watch.svg';
 
+function getSubtleSpecsLabel(specifications) {
+  if (!specifications) return '';
+  const parts = [];
+  const size = specifications.caseDiameterMm;
+  if (size !== undefined && size !== null && String(size).trim() !== '') {
+    parts.push(`${size} mm`);
+  }
+  const movement = specifications.movement;
+  if (movement && String(movement).trim()) {
+    parts.push(String(movement).trim());
+  }
+  return parts.join(' · ');
+}
+
 export function ProductCard({ product, priority = false, eagerFirst = false }) {
   const location = useLocation();
   const [imgError, setImgError] = useState(false);
@@ -18,6 +32,7 @@ export function ProductCard({ product, priority = false, eagerFirst = false }) {
 
   const altText =
     primaryImage?.alt || `Fotografía del reloj ${product.brand} ${product.model}`;
+  const subtleSpecs = getSubtleSpecsLabel(product.specifications);
 
   return (
     <article className="product-card">
@@ -40,6 +55,9 @@ export function ProductCard({ product, priority = false, eagerFirst = false }) {
             className="product-card__img"
             onError={() => setImgError(true)}
           />
+          {subtleSpecs ? (
+            <span className="product-card__media-specs">{subtleSpecs}</span>
+          ) : null}
         </div>
         <div className="product-card__body">
           <span className="product-card__brand">{product.brand}</span>

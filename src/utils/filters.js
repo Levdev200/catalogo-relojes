@@ -2,7 +2,8 @@ import { sortProducts } from './sortProducts.js';
 
 export const DEFAULT_FILTERS = {
   query: '',
-  brand: '',
+  movement: '',
+  size: '',
   minPrice: '',
   maxPrice: '',
   availability: 'all'
@@ -35,22 +36,48 @@ export function validatePriceRange(minPrice, maxPrice) {
   return '';
 }
 
-export function extractBrands(products) {
+export function extractMovements(products) {
   if (!Array.isArray(products)) return [];
-  const brandSet = new Set();
+  const movementMap = new Map();
   for (const product of products) {
-    if (product?.brand && String(product.brand).trim()) {
-      brandSet.add(String(product.brand).trim());
+    const raw = product?.specifications?.movement;
+    if (raw && String(raw).trim()) {
+      const label = String(raw).trim();
+      const key = normalizeText(label);
+      if (!movementMap.has(key)) {
+        movementMap.set(key, label);
+      }
     }
   }
-  return Array.from(brandSet).sort((a, b) => a.localeCompare(b, 'es', { sensitivity: 'base' }));
+  return Array.from(movementMap.values()).sort((a, b) =>
+    a.localeCompare(b, 'es', { sensitivity: 'base' })
+  );
+}
+
+export function extractSizes(products) {
+  if (!Array.isArray(products)) return [];
+  const sizeSet = new Set();
+  for (const product of products) {
+    const raw = product?.specifications?.caseDiameterMm;
+    if (raw !== undefined && raw !== null && raw !== '') {
+      const num = Number(raw);
+      if (Number.isFinite(num) && num > 0) {
+        sizeSet.add(num);
+      }
+    }
+  }
+  return Array.from(sizeSet).sort((a, b) => a - b);
 }
 
 export function filterProducts(products, filters = DEFAULT_FILTERS) {
   if (!Array.isArray(products)) return [];
 
   const normalizedQuery = normalizeText(filters.query);
-  const selectedBrand = filters.brand ? String(filters.brand).trim() : '';
+  const selectedMovement = filters.movement ? normalizeText(filters.movement) : '';
+  const selectedSize =
+    filters.size !== '' && filters.size !== null && filters.size !== undefined
+      ? Number(filters.size)
+      : null;
   const min = parsePriceValue(filters.minPrice);
   const max = parsePriceValue(filters.maxPrice);
   const availability = filters.availability || 'all';
@@ -69,8 +96,16 @@ export function filterProducts(products, filters = DEFAULT_FILTERS) {
       if (!matchesQuery) return false;
     }
 
-    if (selectedBrand && selectedBrand !== 'all') {
-      if (normalizeText(product.brand) !== normalizeText(selectedBrand)) {
+    if (selectedMovement) {
+      const productMovement = normalizeText(product.specifications?.movement);
+      if (productMovement !== selectedMovement) {
+        return false;
+      }
+    }
+
+    if (selectedSize !== null && Number.isFinite(selectedSize)) {
+      const productSize = Number(product.specifications?.caseDiameterMm);
+      if (!Number.isFinite(productSize) || productSize !== selectedSize) {
         return false;
       }
     }
@@ -98,7 +133,8 @@ export function filterProducts(products, filters = DEFAULT_FILTERS) {
 export function hasActiveFilters(filters) {
   return Boolean(
     (filters.query && filters.query.trim()) ||
-      (filters.brand && filters.brand !== 'all') ||
+      (filters.movement && filters.movement.trim()) ||
+      (filters.size !== '' && filters.size !== null && filters.size !== undefined) ||
       (filters.minPrice !== '' && filters.minPrice !== null && filters.minPrice !== undefined) ||
       (filters.maxPrice !== '' && filters.maxPrice !== null && filters.maxPrice !== undefined) ||
       (filters.availability && filters.availability !== 'all')
@@ -114,7 +150,8 @@ export function parseFiltersFromSearchParams(searchParams) {
 
   return {
     query: searchParams.get('q') || '',
-    brand: searchParams.get('brand') || '',
+    movement: searchParams.get('movement') || '',
+    size: searchParams.get('size') || '',
     minPrice: searchParams.get('min') || '',
     maxPrice: searchParams.get('max') || '',
     availability
@@ -126,8 +163,14 @@ export function buildSearchParamsFromFilters(filters) {
   if (filters.query && filters.query.trim()) {
     params.set('q', filters.query.trim());
   }
-  if (filters.brand && filters.brand !== 'all') {
-    params.set('brand', filters.brand);
+  if (filters.movement && filters.movement.trim()) {
+    params.set('movement', filters.movement.trim());
+  }
+  if (filters.size !== '' && filters.size !== null && filters.size !== undefined) {
+    const parsedSize = Number(filters.size);
+    if (Number.isFinite(parsedSize) && parsedSize > 0) {
+      params.set('size', String(parsedSize));
+    }
   }
   const min = parsePriceValue(filters.minPrice);
   if (min !== null) {

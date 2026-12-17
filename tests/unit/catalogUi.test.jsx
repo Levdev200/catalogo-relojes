@@ -26,6 +26,21 @@ describe('Interfaz pública del catálogo', () => {
     );
 
     expect(await screen.findByText('Mostrando 3 relojes')).toBeInTheDocument();
+    expect(screen.getByText('40 mm · Cuarzo')).toBeInTheDocument();
+    expect(screen.getByText('46 mm · Automático')).toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: /Filtros/i }));
+    expect(screen.queryByLabelText('Marca')).not.toBeInTheDocument();
+    expect(screen.getByLabelText('Movimiento')).toBeInTheDocument();
+    expect(screen.getByLabelText('Tamaño de caja')).toBeInTheDocument();
+
+    fireEvent.change(screen.getByLabelText('Movimiento'), { target: { value: 'Automático' } });
+    expect(await screen.findByText('Mostrando 1 reloj')).toBeInTheDocument();
+    expect(screen.getByText('Bajo encargo', { selector: 'span' })).toBeInTheDocument();
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'Limpiar filtros' })[0]);
+    expect(await screen.findByText('Mostrando 3 relojes')).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Aplicar' }));
 
     const searchInput = screen.getByLabelText('Buscar por marca o modelo');
     fireEvent.change(searchInput, { target: { value: 'Boreal' } });
